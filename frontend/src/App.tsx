@@ -357,9 +357,8 @@ export function App() {
           <div className="lg:col-span-5">
             <EmailQueue
               emails={emails}
-              setEmails={setEmails}
               selectedEmailId={selectedEmail?.id ?? null}
-              onSelectEmail={(item) => setSelectedEmailId(item.id)}
+              onSelectEmail={(item: TriagedEmail) => setSelectedEmailId(item.id)}
               isSafeFailMode={isSafeFailMode}
             />
           </div>
